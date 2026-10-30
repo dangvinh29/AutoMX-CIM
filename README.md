@@ -1,4 +1,4 @@
-# AutoMX-CIM: calibrated mixed-signal attention
+# AutoMX-CIM: An MXFP4–Ternary Mixed-Signal Compute-in-Memory Core for Attention Projections
 
 Copyright 2026 EDABK Laboratory.
 
