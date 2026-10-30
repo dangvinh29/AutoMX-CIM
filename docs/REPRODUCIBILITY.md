@@ -15,16 +15,20 @@ Packaging validation and the short RTL/layout check are separate checks.
 image, shared ngspice 44.2 library, Netgen, OpenSTA source/build and Python
 wheel inputs, and the UCI HAR dataset. It contains no old `runs/` or
 `experiments/` directory and no old routed parent checkpoint. Declared hard
-macro IP and benchmark fixtures remain inputs. Restore from the release
-asset with:
+macro IP and benchmark fixtures remain inputs. Download the archive from the
+[Google Drive reproduction-assets folder](https://drive.google.com/drive/folders/182dkLchafQBx1tNYUVZpyNpNAvFWwNjB?usp=drive_link)
+using a browser, then restore the downloaded local file with:
 
 ```bash
 python scripts/restore_runtime.py --archive /path/to/AutoMX_CIM_runtime_inputs_20261030.tar.gz
 ```
 
-An explicit HTTPS release URL may be supplied with `--url URL` instead of
-`--archive`. `runtime_assets.json` records the public URL once the owner has
-uploaded the prepared asset. Local packaging does not publish to GitHub.
+`runtime_assets.json` records the shared folder, exact archive filenames,
+byte counts and publication state. The owner will enable public sharing;
+anonymous downloads have not been verified. The Drive folder is a browser
+page: use manual download followed by `--archive`. If an individual direct
+HTTPS archive URL is supplied separately, the restore script also supports
+`--url URL`. See [reproduction assets](../RELEASE_ASSETS.md).
 
 `AutoMX_CIM_measurement_records_20261029.tar.gz` is optional for execution.
 It preserves detailed numerical records, logs, waveforms in NPZ format,
