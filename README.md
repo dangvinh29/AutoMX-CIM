@@ -11,7 +11,7 @@ Its saved outputs include all 205 executed code cells, measured tables,
 simulator/tool logs and 49 embedded images. Reading the completed notebook
 does not require an EDA installation or a new execution.
 
-![Selected five-block mixed-signal top](exports/AutoMX_CIM_five_block_top_overview.png)
+![Selected five-block mixed-signal top, detailed view](exports/AutoMX_CIM_five_block_top_detail.png)
 
 ## Design and measured results
 
