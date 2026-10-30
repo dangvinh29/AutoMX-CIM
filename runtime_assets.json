@@ -1,0 +1,29 @@
+{
+  "status": "LOCAL_ASSETS_PREPARED_PUBLIC_UPLOAD_PENDING",
+  "publication_note": "Upload both files from release_assets to a public GitHub Release and set download_url before opening the PR.",
+  "runtime": {
+    "filename": "AutoMX_CIM_runtime_inputs_20261030.tar.gz",
+    "bytes": 1454841643,
+    "members": 21424,
+    "required_for": "Fresh complete notebook execution; not required to read saved outputs",
+    "restored_paths": [
+      "inputs/",
+      "pdks/",
+      "tools/",
+      "data/uci_har/"
+    ],
+    "download_url": null
+  },
+  "measurement_records": {
+    "filename": "AutoMX_CIM_measurement_records_20261029.tar.gz",
+    "bytes": 429895973,
+    "members": 20359,
+    "required_for": "Optional detailed review of recorded acquisition/tool records",
+    "restored_paths": [
+      "final_run/"
+    ],
+    "download_url": null
+  },
+  "no_design_or_measurement_changes": true,
+  "selected_report_files_in_git": 1833
+}
